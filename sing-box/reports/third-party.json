@@ -26,7 +26,7 @@
       "min_rules": 17,
       "sha256": "6ec16f5da986a15c62e80192f5b445dcdaf88607987923120761c1388eeb243d",
       "input_rules": 35,
-      "converted_values": 4204,
+      "converted_values": 4179,
       "asn": [
         "20473"
       ],
@@ -506,8 +506,8 @@
       "sha256": "9f3da27692d2800c8fa324b47b90cd5599af519c97026400bb52f70812653e73"
     },
     "20473": {
-      "prefix_count": 4170,
-      "sha256": "f427323cd93c76b809522ade1fde49945e2c87f05c66d4a5852d59ebed9b9b9e"
+      "prefix_count": 4145,
+      "sha256": "9b3eba3f691afe6efac9c0fc2c50afa4408aa5cdce14949db7410551c682c93f"
     },
     "211157": {
       "prefix_count": 3,
