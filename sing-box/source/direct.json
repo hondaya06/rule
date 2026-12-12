@@ -205,6 +205,11 @@
       "domain_suffix": [
         "skyee360.com"
       ]
+    },
+    {
+      "domain": [
+        "apd-pcdnwxlogin.teg.tencent-cloud.net"
+      ]
     }
   ]
 }
