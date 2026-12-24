@@ -11,9 +11,6 @@ DOMAIN-SUFFIX,checkip.dyndns.org
 DOMAIN-SUFFIX,checkipv6.dyndns.org
 DOMAIN-SUFFIX,ifconfig.co
 DOMAIN-SUFFIX,api.myip.com
-# ImmortalWrt 软件仓库
-DOMAIN-SUFFIX,immortalwrt.org
-DOMAIN-SUFFIX,vsean.net
 # 其他域名
 DOMAIN-SUFFIX,kit327.com
 DOMAIN-SUFFIX,ipapi.co
@@ -21,8 +18,6 @@ DOMAIN-SUFFIX,ip6.seeip.org
 DOMAIN-SUFFIX,members.3322.org
 # 松下智能家居
 DOMAIN-SUFFIX,psmartcloud.com
-# Akamai CDN
-DOMAIN-SUFFIX,akamaihd.net
 # FinalShell
 IP-CIDR,5.5.5.5/32,no-resolve
 # Emby 小雅 相关
@@ -35,12 +30,8 @@ DOMAIN-SUFFIX,wwwh.eu.org
 DOMAIN-SUFFIX,1996999.xyz
 # 国内 CDN
 DOMAIN-SUFFIX,cjjd19.com
-# UniGetUI
-DOMAIN-SUFFIX,powershellgallery.com
 # NTP Pool Project
 DOMAIN-SUFFIX,pool.ntp.org
-# Dell
-DOMAIN-SUFFIX,dell.com
 # 其他
 DOMAIN-SUFFIX,qbittorrent.org
 DOMAIN-KEYWORD,aria2
