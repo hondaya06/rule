@@ -11,14 +11,11 @@ HOST-SUFFIX,checkip.dyndns.org,direct
 HOST-SUFFIX,checkipv6.dyndns.org,direct
 HOST-SUFFIX,ifconfig.co,direct
 HOST-SUFFIX,api.myip.com,direct
-HOST-SUFFIX,immortalwrt.org,direct
-HOST-SUFFIX,vsean.net,direct
 HOST-SUFFIX,kit327.com,direct
 HOST-SUFFIX,ipapi.co,direct
 HOST-SUFFIX,ip6.seeip.org,direct
 HOST-SUFFIX,members.3322.org,direct
 HOST-SUFFIX,psmartcloud.com,direct
-HOST-SUFFIX,akamaihd.net,direct
 IP-CIDR,5.5.5.5/32,direct
 HOST-SUFFIX,ddsrem.com,direct
 HOST-SUFFIX,ipinfo.io,direct
@@ -28,9 +25,7 @@ HOST-SUFFIX,xhofe.top,direct
 HOST-SUFFIX,wwwh.eu.org,direct
 HOST-SUFFIX,1996999.xyz,direct
 HOST-SUFFIX,cjjd19.com,direct
-HOST-SUFFIX,powershellgallery.com,direct
 HOST-SUFFIX,pool.ntp.org,direct
-HOST-SUFFIX,dell.com,direct
 HOST-SUFFIX,qbittorrent.org,direct
 HOST-KEYWORD,aria2,direct
 HOST-KEYWORD,thunder,direct
