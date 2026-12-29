@@ -1,2 +1,11 @@
 DOMAIN-SUFFIX,msmp.abchina.com.cn
 DOMAIN-SUFFIX,qrstuvwxyzab.com
+DOMAIN-KEYWORD,.smtcdns.
+DOMAIN-SUFFIX,pull-rtmp-l11.ixigua.com
+DOMAIN-SUFFIX,push-rtmp-l1.ixigua.com
+DOMAIN-SUFFIX,pull-hs-f5-hot.flive.douyincdn.com
+DOMAIN-SUFFIX,flive.douyincdn.com
+DOMAIN-SUFFIX,p2p-v.byteoversea.com
+DOMAIN-KEYWORD,volcvideo
+DOMAIN-KEYWORD,lf3-p2p
+DOMAIN-KEYWORD,p2p-snssdk
