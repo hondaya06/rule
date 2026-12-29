@@ -12,38 +12,8 @@
       ]
     },
     {
-      "domain_keyword": [
-        ".smtcdns"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "pull-rtmp-l11.ixigua.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "push-rtmp-l1.ixigua.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "pull-hs-f5-hot.flive.douyincdn.com"
-      ]
-    },
-    {
-      "domain_suffix": [
-        "flive.douyincdn.com"
-      ]
-    },
-    {
       "domain_suffix": [
         "p2p-v.byteoversea.com"
-      ]
-    },
-    {
-      "domain_keyword": [
-        "volcvideo"
       ]
     },
     {
@@ -54,6 +24,106 @@
     {
       "domain_keyword": [
         "p2p-snssdk"
+      ]
+    },
+    {
+      "domain": [
+        "stun1.douyucdn.cn"
+      ]
+    },
+    {
+      "domain": [
+        "stun.douyucdn.cn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        ".pcdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        ".mcdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        ".hcdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "bsccdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "yfp2p"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "onethingpcs"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "pkoplink"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "p2cdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "saxysec"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "p2pchunk"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "dyp2p"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "p2plive"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "p2pvod"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "xyp2p"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "qtp2p"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "cdnbye"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "peercdn"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "ks-p2p"
       ]
     }
   ]
