@@ -10,6 +10,51 @@
       "domain_suffix": [
         "qrstuvwxyzab.com"
       ]
+    },
+    {
+      "domain_keyword": [
+        ".smtcdns"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pull-rtmp-l11.ixigua.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "push-rtmp-l1.ixigua.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "pull-hs-f5-hot.flive.douyincdn.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "flive.douyincdn.com"
+      ]
+    },
+    {
+      "domain_suffix": [
+        "p2p-v.byteoversea.com"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "volcvideo"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "lf3-p2p"
+      ]
+    },
+    {
+      "domain_keyword": [
+        "p2p-snssdk"
+      ]
     }
   ]
 }
