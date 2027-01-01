@@ -4,7 +4,7 @@
       "name": "limbopro-Adblock4limbo",
       "url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/QuantumultX/rule/Adblock4limbo.list",
       "min_rules": 271,
-      "sha256": "2ea9f390326f6a017ed8745420c6abfcf08c63ad114fc9e9db9f1805d03e7b43",
+      "sha256": "32dc203000e8d12c719421946e8d2fc3e1f354e460b7852cf8abfa906dc8b51a",
       "input_rules": 551,
       "converted_values": 529,
       "asn": [],
@@ -26,7 +26,7 @@
       "min_rules": 17,
       "sha256": "6ec16f5da986a15c62e80192f5b445dcdaf88607987923120761c1388eeb243d",
       "input_rules": 35,
-      "converted_values": 2466,
+      "converted_values": 2475,
       "asn": [
         "20473"
       ],
@@ -506,8 +506,8 @@
       "sha256": "6c67089d24e3001e103bc34fd93f2fadbbe088c7b4f579e9dd3814fbb21fc131"
     },
     "20473": {
-      "prefix_count": 2432,
-      "sha256": "e861207c06ace118158840ac655c14611cb77a236c07161eab1b67ba7b719f1e"
+      "prefix_count": 2441,
+      "sha256": "18c716dc6e267887fd6b26c994af6d29b67954ffc2bcf73109ad28279f906626"
     },
     "211157": {
       "prefix_count": 3,
